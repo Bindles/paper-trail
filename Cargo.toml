@@ -1,0 +1,19 @@
+[package]
+name = "paper-trail"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT"
+authors = ["Bindles"]
+description = "Version snapshots, diffs and restore shaped like the paper_trail gem, with an in-memory store and a store trait."
+repository = "https://github.com/Bindles/paper-trail"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/paper-trail"
+readme = "README.md"
+keywords = ["rustports", "rust", "rails"]
+categories = ["development-tools"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1" }
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = { version = "2" }
